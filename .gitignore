@@ -43,3 +43,6 @@ __marimo__/
 
 # Cursor slash commands (local filled copies; templates live in cursor_commands)
 .cursor/commands/
+
+# Local watch / assessment run logs
+assessments/
